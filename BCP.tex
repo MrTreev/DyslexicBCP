@@ -194,6 +194,24 @@ heightrounded]{geometry}
   #1 : #2
 }
 
+\newcommand{\psalmref}[1]{
+  Ps. #1.
+}
+
+\usepackage{longtable}
+\usepackage{booktabs}
+\usepackage{array}
+\providecommand{\blank}{\rule[-0.3ex]{2.5em}{0.4pt}}  % the "——" blanks
+
+\newenvironment{lessonsbooks}{
+  \footnotesize \begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.25\linewidth}
+                                     >{\raggedright\arraybackslash}p{0.75\linewidth}@{}}
+  \toprule \textit{Book} & \textit{Named as} \\ \midrule \endhead \bottomrule \endfoot
+}{\end{longtable}}
+
+\newcommand{\prayerbreak}[0]{}
+\newcommand{\prayersource}[1]{}
+
 \begin{document}
 
 \include{bcp/00-0-titlepage}
@@ -226,6 +244,8 @@ heightrounded]{geometry}
 \include{bcp/33-articles-of-religion}
 \include{bcp/90-preparation}
 \include{bcp/91-confession-before-morning-or-evening-prayer}
+\include{bcp/92-benediction-of-the-blessed-sacrament}
+\include{bcp/93-announcing-the-lessons}
 \include{bcp/97-prime}
 \include{bcp/98-compline}
 \include{bcp/99-marian-anthems}
